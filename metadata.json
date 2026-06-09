@@ -1,0 +1,6 @@
+{
+  "name": "ENGleaner",
+  "description": "An elegant and interactive English vocabulary builder and quiz application, allowing users to master advanced words with focused daily challenges, detailed stats tracking, and personalized mistake reviews based on cognitive patterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
